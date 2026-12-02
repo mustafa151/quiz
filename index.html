@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#6a4cff">
+<meta name="description" content="لِمّة العيلة — أنشئوا مسابقاتكم وتنافسوا مع العائلة والأصدقاء عبر شبكة Wi‑Fi دون الحاجة إلى الإنترنت.">
+<title>لِمّة العيلة | المرح يجمعنا</title>
+<style>
+:root{--purple:#6a4cff;--deep:#21145b;--ink:#201b36;--muted:#716d82;--bg:#fbfaff;--line:#eeeafd;--yellow:#ffd66b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.2rem;color:var(--deep)}
+.logo{width:44px;height:44px;border-radius:15px;background:linear-gradient(145deg,#8b72ff,var(--purple));display:grid;place-items:center;color:white;font-size:24px;box-shadow:0 8px 20px #6a4cff35}
+.links{display:flex;gap:22px;color:#57516f;font-size:.92rem}.links a:hover{color:var(--purple)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;border-radius:14px;background:var(--purple);color:white;font-weight:800;box-shadow:0 10px 24px #6a4cff30;transition:.2s}.btn:hover{transform:translateY(-2px);background:#5638ef}.btn.light{background:white;color:var(--purple);box-shadow:none}
+.hero{padding:84px 0 72px;overflow:hidden;background:radial-gradient(circle at 10% 10%,#eee9ff 0,transparent 32%),linear-gradient(135deg,#fbfaff,#f1edff)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px}.eyebrow{display:inline-block;background:#e9e4ff;color:var(--purple);padding:5px 13px;border-radius:99px;font-size:.85rem;font-weight:bold}
+h1{font-size:clamp(2.5rem,5vw,4.4rem);line-height:1.2;margin:18px 0;color:var(--deep)}h1 span{color:var(--purple)}.lead{font-size:1.12rem;color:var(--muted);max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.visual{min-height:350px;display:grid;place-items:center;position:relative}.game-card{width:min(350px,90%);background:white;border:1px solid #eee9ff;border-radius:30px;padding:25px;box-shadow:0 30px 70px #39218a20;transform:rotate(-3deg)}
+.game-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.9rem}.pill{background:#f0edff;color:var(--purple);padding:4px 12px;border-radius:99px}
+.question{background:#f8f6ff;border-radius:20px;padding:24px 15px;text-align:center;margin:20px 0;font-size:1.2rem;font-weight:bold;color:var(--deep)}
+.answers{display:grid;grid-template-columns:1fr 1fr;gap:10px}.answer{padding:12px;text-align:center;border:1px solid var(--line);border-radius:13px;font-weight:bold}.answer:nth-child(2){background:#fff5d9;border-color:#ffe5a0}.answer:nth-child(3){background:#e9f9f2;border-color:#c9efdc}.float{position:absolute;border-radius:20px;padding:13px 18px;background:white;box-shadow:0 15px 35px #39218a18;font-weight:bold}.f1{top:15px;right:0;color:#f19b20;transform:rotate(8deg)}.f2{bottom:20px;left:0;color:var(--purple);transform:rotate(-8deg)}
+section{padding:78px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.section-head h2{font-size:2.1rem;color:var(--deep);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature,.step,.faq-item{background:white;border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 10px 30px #39218a08}
+.icon{width:52px;height:52px;border-radius:17px;background:#f0edff;display:grid;place-items:center;font-size:25px;margin-bottom:12px}.feature h3,.step h3{margin:5px 0;color:var(--deep)}.feature p,.step p{margin:0;color:var(--muted);font-size:.95rem}
+.about{background:white}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about-art{background:linear-gradient(145deg,#7e66ff,#3921a2);border-radius:30px;padding:35px;color:white;text-align:center;min-height:260px;display:grid;place-content:center}.about-art strong{font-size:2rem;line-height:1.4}.about-copy h2{font-size:2rem;color:var(--deep);margin:0 0 12px}.about-copy p{color:var(--muted)}
+.steps{grid-template-columns:repeat(3,1fr)}.number{font-size:2rem;color:var(--purple);font-weight:900}
+.gallery{background:#f5f2ff}.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.shot{min-height:280px;border:2px dashed #cfc5ff;border-radius:24px;background:#fff;display:grid;place-items:center;text-align:center;padding:20px;color:#8179a0}.shot b{display:block;color:var(--deep);font-size:1.05rem}
+.faq{max-width:820px;margin:auto;display:grid;gap:12px}.faq-item h3{font-size:1rem;margin:0 0 5px;color:var(--deep)}.faq-item p{margin:0;color:var(--muted)}
+.download{background:linear-gradient(130deg,#24145f,#6a4cff);color:white;text-align:center}.download h2{font-size:2.2rem;margin:0 0 8px}.download p{color:#e3ddff;margin:0 0 24px}.download .btn{background:var(--yellow);color:#38236f;box-shadow:none}
+footer{padding:28px 0;background:#171039;color:#d8d1ff}.foot{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}.foot small{color:#aaa1d4}.foot-links{display:flex;gap:18px;font-size:.9rem}
+@media(max-width:800px){.links{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:55px 0}.visual{min-height:300px}.grid,.steps,.shots{grid-template-columns:1fr 1fr}section{padding:58px 0}}
+@media(max-width:520px){.grid,.steps,.shots{grid-template-columns:1fr}.hero-grid{gap:20px}.visual{min-height:280px}.game-card{padding:18px}.section-head h2{font-size:1.7rem}.foot{justify-content:center;text-align:center}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home"><span class="logo">؟</span><span>لِمّة العيلة</span></a>
+<div class="links"><a href="#about">عن التطبيق</a><a href="#features">المميزات</a><a href="#how">طريقة اللعب</a><a href="#screens">صور التطبيق</a><a href="#faq">الأسئلة الشائعة</a></div>
+<a class="btn" href="#download">حمّل التطبيق</a>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><span class="eyebrow">اللعب أحلى لما نكون مع بعض</span><h1>خلّوا كل لَمّة<br><span>حكاية من المرح!</span></h1>
+<p class="lead">أنشئوا مسابقاتكم، اختبروا معلوماتكم، وتنافسوا مع العائلة والأصدقاء عبر شبكة Wi‑Fi المحلية دون الحاجة إلى الإنترنت.</p>
+<div class="actions"><a class="btn" href="#download">ابدأوا المرح الآن</a><a class="btn light" href="#how">اكتشفوا طريقة اللعب</a></div></div>
+<div class="visual"><div class="float f1">🏆 تحدّي العيلة</div><div class="game-card"><div class="game-top"><b>مسابقة ثقافة عامة</b><span class="pill">السؤال 1 / 10</span></div><div class="question">ما هو أكبر كوكب في المجموعة الشمسية؟</div><div class="answers"><div class="answer">الأرض</div><div class="answer">المشتري</div><div class="answer">المريخ</div><div class="answer">زحل</div></div></div><div class="float f2">🎉 مين هيكسب؟</div></div>
+</div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div class="about-art"><div style="font-size:3rem">👨‍👩‍👧‍👦</div><strong>لِمّة العيلة<br>المرح يجمعنا</strong><div>أسئلة • تحديات • ضحك</div></div><div class="about-copy"><span class="eyebrow">عن التطبيق</span><h2>حوّلوا تجمعاتكم إلى منافسات ممتعة</h2><p>لِمّة العيلة هو تطبيق مسابقات عائلية يتيح لكم إنشاء أسئلتكم ومسابقاتكم الخاصة، وتشغيل اللعبة من جهاز المضيف ومشاركة بقية اللاعبين من أجهزتهم على الشبكة المحلية.</p><p>سواء كنتم في البيت أو في تجمع مع الأصدقاء، جهّزوا أسئلتكم واستعدوا لتحدٍ مليء بالحماس.</p></div></div></section>
+<section id="features"><div class="wrap"><div class="section-head"><span class="eyebrow">كل ما تحتاجونه للمرح</span><h2>مميزات لِمّة العيلة</h2><p>أدوات بسيطة لتصنعوا مسابقاتكم بالطريقة التي تحبونها.</p></div>
+<div class="grid">
+<div class="feature"><div class="icon">🎮</div><h3>مسابقاتكم الخاصة</h3><p>أنشئوا مسابقات وأسئلة تناسب عائلتكم واهتماماتكم.</p></div>
+<div class="feature"><div class="icon">📶</div><h3>اللعب عبر Wi‑Fi</h3><p>اتصلوا بالشبكة المحلية والعبوا معًا دون الحاجة إلى الإنترنت أثناء اللعب المحلي.</p></div>
+<div class="feature"><div class="icon">🖼️</div><h3>أسئلة بالصور</h3><p>أضيفوا صورًا للأسئلة أو للاختيارات لتجربة أكثر تنوعًا.</p></div>
+<div class="feature"><div class="icon">👥</div><h3>اللعب الجماعي</h3><p>جهاز للمضيف وبقية الأجهزة للمتسابقين.</p></div>
+<div class="feature"><div class="icon">🏆</div><h3>نتائج ومنافسة</h3><p>تابعوا الإجابات والنتائج واكتشفوا صاحب المركز الأول.</p></div>
+<div class="feature"><div class="icon">😂</div><h3>تفاعلات مرحة</h3><p>أضيفوا أجواء من المرح بتعبيرات وتفاعلات أثناء المسابقة.</p></div>
+</div></div></section>
+<section id="how"><div class="wrap"><div class="section-head"><span class="eyebrow">ثلاث خطوات وتبدأ المتعة</span><h2>كيف تلعبون؟</h2><p>جهّزوا أجهزتكم على شبكة Wi‑Fi واحدة، ثم ابدأوا التحدي.</p></div>
+<div class="grid steps"><div class="step"><div class="number">01</div><div class="icon">📱</div><h3>أنشئوا المسابقة</h3><p>اختاروا مسابقة أو أنشئوا واحدة، ثم ابدأوا غرفة اللعب من جهاز المضيف.</p></div><div class="step"><div class="number">02</div><div class="icon">🤝</div><h3>انضموا إلى الغرفة</h3><p>يفتح بقية اللاعبين التطبيق على أجهزتهم وينضمون إلى غرفة المضيف عبر الشبكة المحلية.</p></div><div class="step"><div class="number">03</div><div class="icon">🎊</div><h3>ابدأوا المنافسة</h3><p>أجيبوا عن الأسئلة، تابعوا النقاط، واستمتعوا بمعرفة الفائز!</p></div></div></div></section>
+<section class="gallery" id="screens"><div class="wrap"><div class="section-head"><span class="eyebrow">من داخل التطبيق</span><h2>شاهدوا لِمّة العيلة</h2><p>يمكن استبدال هذه المساحات بلقطات الشاشة الفعلية للتطبيق قبل نشر الموقع.</p></div>
+<div class="shots"><div class="shot"><div><b>الشاشة الرئيسية</b>أضيفوا لقطة الشاشة الرئيسية هنا</div></div><div class="shot"><div><b>إنشاء المسابقة</b>أضيفوا لقطة إعداد المسابقة هنا</div></div><div class="shot"><div><b>اللعب والنتائج</b>أضيفوا لقطات اللعب والنتائج هنا</div></div></div></div></section>
+<section id="faq"><div class="wrap"><div class="section-head"><span class="eyebrow">هل لديكم سؤال؟</span><h2>الأسئلة الشائعة</h2></div><div class="faq">
+<div class="faq-item"><h3>هل يمكن اللعب دون إنترنت؟</h3><p>نعم، يمكن اللعب الجماعي المحلي عبر شبكة Wi‑Fi، ولا يلزم اتصال الإنترنت أثناء اللعب على الشبكة المحلية.</p></div>
+<div class="faq-item"><h3>هل يحتاج كل لاعب إلى جهاز؟</h3><p>نعم، يستخدم المضيف جهازًا لإدارة المسابقة، وينضم اللاعبون من أجهزتهم.</p></div>
+<div class="faq-item"><h3>هل يمكنني إنشاء أسئلتي الخاصة؟</h3><p>نعم، يتيح التطبيق إنشاء المسابقات وتحرير الأسئلة وإضافة الصور.</p></div>
+<div class="faq-item"><h3>هل أستطيع تنزيل مسابقات جاهزة؟</h3><p>يمكنك استعراض مكتبة المسابقات وتنزيل المسابقات المتاحة، ثم استخدامها لاحقًا دون اتصال بالإنترنت.</p></div>
+</div></div></section>
+<section class="download" id="download"><div class="wrap"><h2>جاهزين للمنافسة؟</h2><p>حمّلوا لِمّة العيلة واجمعوا أحبابكم حول تحدٍ جديد.</p><a class="btn" href="#" aria-label="رابط تحميل التطبيق سيضاف لاحقًا">رابط Google Play سيُضاف قريبًا</a></div></section>
+</main>
+<footer><div class="wrap foot"><div><b>لِمّة العيلة</b><br><small>لأن أجمل الأوقات هي التي نقضيها معًا.</small></div><div class="foot-links"><a href="https://mustafa151.github.io/quiz/" target="_blank" rel="noopener">سياسة الخصوصية</a><a href="mailto:nustafanady151@gmail.com">تواصل معنا</a></div><small>© <span id="year">2026</span> لِمّة العيلة</small></div></footer>
+</body></html>
